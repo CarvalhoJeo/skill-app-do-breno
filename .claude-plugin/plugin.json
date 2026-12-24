@@ -1,0 +1,7 @@
+{
+  "name": "app-do-breno",
+  "version": "1.0.0",
+  "description": "Skill não oficial que lança e consulta movimentações na versão web do app do Breno pelo navegador.",
+  "author": { "name": "Luca Carvalho", "url": "https://github.com/CarvalhoJeo" },
+  "repository": "https://github.com/CarvalhoJeo/skill-app-do-breno"
+}

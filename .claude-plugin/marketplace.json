@@ -1,0 +1,12 @@
+{
+  "name": "skill-app-do-breno",
+  "description": "Skill não oficial do app do Breno para o Claude.",
+  "owner": { "name": "Luca Carvalho", "url": "https://github.com/CarvalhoJeo" },
+  "plugins": [
+    {
+      "name": "app-do-breno",
+      "source": "./",
+      "description": "Lança e consulta movimentações na versão web do app do Breno pelo navegador."
+    }
+  ]
+}
